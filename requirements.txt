@@ -1,0 +1,17 @@
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-text-splitters
+langchain-openai
+langchain-pinecone
+weaviate-client
+langchain-weaviate
+boto3
+pypdf
+bitsandbytes>=0.46.1
+unstructured
+unstructured[pdf]
+unstructured[local-inference]
+pdf2image
+pillow
+flask
